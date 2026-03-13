@@ -1,0 +1,9 @@
+{
+  "name": "ai-carwash",
+  "version": "1.0.0",
+  "description": "AI Car Wash Operations Manager",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

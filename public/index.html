@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Car Wash Operations Manager</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Operations Control</p>
+          <h1>AI Car Wash Operations Manager</h1>
+          <p class="hero-copy">
+            Monitor queue priority, worker assignments, and surge pricing in one live troubleshooting view.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button id="refreshButton" class="primary-button">Refresh State</button>
+          <div id="refreshStatus" class="status-banner">Waiting for first refresh...</div>
+          <label class="toggle-card">
+            <span>Force Rush Pricing</span>
+            <input id="rushToggle" type="checkbox" />
+          </label>
+        </div>
+      </section>
+
+      <section class="summary-grid" id="summaryGrid"></section>
+
+      <section class="panel-grid">
+        <article class="panel">
+          <h2>Priority Queue</h2>
+          <div id="queuePanel" class="list-panel"></div>
+        </article>
+
+        <article class="panel">
+          <h2>Worker Assignments</h2>
+          <div id="staffPanel" class="list-panel"></div>
+        </article>
+
+        <article class="panel">
+          <h2>Pricing</h2>
+          <div id="pricingPanel" class="list-panel"></div>
+        </article>
+
+        <article class="panel">
+          <h2>Troubleshooting Log</h2>
+          <div id="logPanel" class="list-panel"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+  </html>

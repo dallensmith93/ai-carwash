@@ -1,0 +1,37 @@
+[
+  {
+    "id": "EMP-201",
+    "name": "Tina",
+    "role": "Lead Detailer",
+    "skillLevel": 5,
+    "status": "available"
+  },
+  {
+    "id": "EMP-202",
+    "name": "Marcus",
+    "role": "Wash Tech",
+    "skillLevel": 4,
+    "status": "available"
+  },
+  {
+    "id": "EMP-203",
+    "name": "Elena",
+    "role": "Interior Specialist",
+    "skillLevel": 4,
+    "status": "available"
+  },
+  {
+    "id": "EMP-204",
+    "name": "Sam",
+    "role": "Drying Tech",
+    "skillLevel": 3,
+    "status": "busy"
+  },
+  {
+    "id": "EMP-205",
+    "name": "Chris",
+    "role": "Prep Tech",
+    "skillLevel": 2,
+    "status": "available"
+  }
+]

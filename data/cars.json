@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CAR-101",
+    "customerName": "Maya",
+    "vehicleType": "sedan",
+    "serviceLevel": "deluxe",
+    "membershipTier": "premium",
+    "waitMinutes": 18,
+    "dirtLevel": 6,
+    "isExpress": false
+  },
+  {
+    "id": "CAR-102",
+    "customerName": "Jordan",
+    "vehicleType": "truck",
+    "serviceLevel": "detail",
+    "membershipTier": "standard",
+    "waitMinutes": 11,
+    "dirtLevel": 9,
+    "isExpress": false
+  },
+  {
+    "id": "CAR-103",
+    "customerName": "Priya",
+    "vehicleType": "coupe",
+    "serviceLevel": "basic",
+    "membershipTier": "standard",
+    "waitMinutes": 24,
+    "dirtLevel": 4,
+    "isExpress": true
+  },
+  {
+    "id": "CAR-104",
+    "customerName": "Luis",
+    "vehicleType": "van",
+    "serviceLevel": "detail",
+    "membershipTier": "premium",
+    "waitMinutes": 9,
+    "dirtLevel": 8,
+    "isExpress": false
+  },
+  {
+    "id": "CAR-105",
+    "customerName": "Avery",
+    "vehicleType": "suv",
+    "serviceLevel": "deluxe",
+    "membershipTier": "standard",
+    "waitMinutes": 16,
+    "dirtLevel": 7,
+    "isExpress": false
+  },
+  {
+    "id": "CAR-106",
+    "customerName": "Noah",
+    "vehicleType": "sedan",
+    "serviceLevel": "basic",
+    "membershipTier": "premium",
+    "waitMinutes": 6,
+    "dirtLevel": 3,
+    "isExpress": true
+  }
+]
